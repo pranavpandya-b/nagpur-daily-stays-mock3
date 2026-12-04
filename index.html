@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ecebe7">
+<link rel="icon" href="img/logo-400.webp" type="image/webp">
+<title>Nagpur Daily Stays Studio</title>
+<meta name="description" content="nagpur daily stays: three homes in the Orange City, booked direct.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&family=Host+Grotesk:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Mukta:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="corner" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"><i class="x"></i><i class="y"></i><i class="br"></i><span class="lb" id="curl"></span></div>
+<div class="prev" id="prev" aria-hidden="true"><img alt="" id="previ"></div>
+
+<header class="hd" id="hd"><div class="hd-in g">
+ <a class="brand" href="#/" data-act="top" data-cur="back to top">nagpur daily stays</a>
+ <button class="mk" id="mk" aria-label="Spin the orange" data-cur="drag to spin">n<span class="ms" id="ms"></span></button>
+ <div class="hr"><a class="book-h" href="#/book" data-cur="book direct">Book</a><div style="position:relative"><button class="lang" data-act="lang" aria-label="Language" data-cur="language">EN</button><div class="langm" id="langm"><button data-act="setlang" data-v="EN">English</button><button data-act="setlang" data-v="HI">हिंदी</button><button data-act="setlang" data-v="MR">मराठी</button></div></div><button class="menu-b" data-act="menu" id="menub" aria-expanded="false">Menu</button></div>
+</div></header>
+
+<nav class="menu" id="menu" aria-label="Menu" aria-hidden="true"></nav>
+<main id="app"></main>
+<div class="mbar" id="mbar"><span class="ast" data-ast></span><span>Three homes, booked direct</span><a class="pill" href="#/book">Check dates</a></div>
+<section class="ov" id="ovh" role="dialog" aria-modal="true" aria-label="Home"></section>
+<button class="xb" id="xbh" data-act="close" data-cur="close">Close</button>
+<section class="ov" id="ovb" role="dialog" aria-modal="true" aria-label="Booking"></section>
+<button class="xb" id="xbb" data-act="close" data-cur="close">Close</button>
+<div class="bar" id="bar"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
